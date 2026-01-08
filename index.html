@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Md Faisal Hoda Professional Portfolio - Full Stack Developer">
+    <title>Md Faisal Hoda | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="intro">
+            <h1>Md Faisal Hoda</h1>
+            <p>Full Stack Developer | Java Development | Competitive Programmer</p>
+            <br>
+            <a href="#experience" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Work Experience</h2>
+        <div class="experience-item">
+            <h3>Tata Consultancy Services - Assistant System Engineer</h3>
+            <p>May 2024 – Present | Mumbai, India</p>
+            <ul>
+                <li>Enhanced Batch Processing Time: By implementing record state tracking to detect previously processed
+                    entries, preventing duplicate processing and reducing overall batch execution time. Designed a
+                    fallback mechanism to reload records from input files if unavailable in both the active database and
+                    S3
+                    storage.</li>
+                <li>Introduced New Step In Existing Batch: Created and integrated a monthly batch step to archive and
+                    purge database records older than two years by exporting them to AWS S3 and deleting them using
+                    chunk-based processing, ensuring data retention compliance, system scalability, and improved
+                    performance.</li>
+                <li>Microservices Management and Java Upgrade: Managed over 300 microservices and contributed to the
+                    migration from Java 8 to Java 21, deploying several features to production with zero defects.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Osmosys Software Solutions - Trainee (Intern)</h3>
+            <p>Jan 2023 – June 2023 | Hyderabad, India</p>
+            <ul>
+                <li>Testing and Feature Implementation: Performed feature testing and bug reporting for senior-developed
+                    modules, ensuring application stability. Developed internal features including profile image upload
+                    and indicator-based category identification.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+
+            <!-- First 3 projects -->
+
+            <div class="project">
+                <h3>School ERP System (Jan 2024)</h3>
+                <p>Designed and developed a comprehensive School ERP System with role-based modules (Admin, Teacher,
+                    Student, and Prospective Student) to manage end-to-end school operations, including admissions, fees
+                    collection, transportation, notifications, and user management.
+                    Designed and developed a comprehensive School ERP System with role-based modules (Admin, Teacher,
+                    Student, and Prospective Student) to manage end-to-end school operations, including admissions, fees
+                    collection, transportation, notifications, and user management.
+                </p>
+                <p><strong>Tech Stack:</strong> React Js, ASP.NET, MySQL.</p>
+            </div>
+
+            <div class="project">
+                <h3>Microservices Architecture for Online Shopping App (Aug 2023 - Oct 2023)</h3>
+                <p>Designed and implemented a scalable microservices-based architecture using Java, featuring distinct
+                    services for product management, order processing, notifications, and inventory control. Integrated
+                    Netflix Eureka for service discovery, implemented circuit breakers for fault tolerance, and employed
+                    an API gateway for efficient routing.</p>
+                <p><strong>Tech Stack:</strong> Java · Spring Boot · Apache Kafka · Docker · Kubernetes · MongoDB Atlas
+                    · MySQL</p>
+            </div>
+
+            <!-- Hidden projects initially -->
+            <div class="hidden" id="more-projects">
+
+                <div class="project">
+                    <h3>ToDo App (Aug 2022 - Sep 2022)</h3>
+                    <p>The project uses express routes to post updates and delete the data in the MongoDB database and
+                        subsequently render results on the website for the user. Features: Add a new task, Delete tasks,
+                        Update tasks, and Delete all tasks.</p>
+                    <p><strong>Tech Stack:</strong> HTML · CSS · NodeJS · MongoDB · EJS · Mongoose · Javascript ·
+                        ExpressJS</p>
+                </div>
+
+                <div class="project">
+                    <h3>Music Player (Mar 2022 - Apr 2022)</h3>
+                    <p>Created a music player with a clean user interface to play music in the browser. Implemented
+                        features like play/pause button, previous/next track button, and seek slider that can be used to
+                        control the playback.</p>
+                    <p><strong>Tech Stack:</strong> HTML · CSS · Javascript</p>
+                </div>
+
+                <div class="project">
+                    <h3>WeatherApp (Dec 2021 - Jan 2022)</h3>
+                    <p>A simple Weather web app using OpenWeather API. Users can search weather for any city or place,
+                        and the background image changes to a popular landmark of the searched place.</p>
+                    <p><strong>Tech Stack:</strong> HTML · CSS · Javascript · Postman</p>
+                </div>
+
+            </div>
+
+            <!-- View More button -->
+            <p class="view-more" onclick="toggleProjects()">View More</p>
+
+        </div>
+
+    </section>
+
+    <section id="achievements">
+        <h2>Awards And Achievements</h2>
+        <ul>
+            <li>Secured 2nd position among 15+ colleges at the
+                national level coding competition, NSC Codevita 2022 by Bharati Vidyapeeth's Institute of. Computer Applications and Management, BVICAM, New Delhi.
+            </li>
+
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out to discuss job opportunities or projects!</p>
+        <ul>
+            <li>Email: <a href="mailto:mdfaisal2203@gmail.com">mdfaisal2203@gmail.com</a></li>
+            <li>Phone: +91-9821511386</li>
+            <li>LinkedIn: <a href="www.linkedin.com/in/md-faisal-hoda-62b4b11ab" target="_blank">LinkedIn Profile</a>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Md Faisal Hoda. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
